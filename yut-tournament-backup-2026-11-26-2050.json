@@ -1,0 +1,1282 @@
+{
+ "app": "yut-tournament",
+ "version": 1,
+ "savedAt": 1795744226802,
+ "state": {
+  "numTeams": 39,
+  "targetTeams": 39,
+  "rrRounds": 3,
+  "rrSize": 3,
+  "points": [
+   5,
+   2,
+   0,
+   0,
+   0
+  ],
+  "names": [],
+  "customNames": {
+   "YA Bros 3": "Dartmouth"
+  },
+  "pins": [
+   {
+    "label": "Senior 1",
+    "board": 1
+   },
+   {
+    "label": "Senior 2",
+    "board": 2
+   },
+   {
+    "label": "Senior 3",
+    "board": 3
+   }
+  ],
+  "pinsElim": true,
+  "rules": {
+   "M3": {
+    "p": 2,
+    "x": "exact",
+    "w": 1
+   },
+   "M1": {
+    "p": 2,
+    "x": "exact",
+    "w": 1
+   },
+   "E1": {
+    "p": 2,
+    "x": "exact",
+    "w": 1
+   },
+   "E2": {
+    "p": 2,
+    "x": "exact",
+    "w": 1
+   },
+   "M2": {
+    "p": 2,
+    "x": "exact",
+    "w": 1
+   }
+  },
+  "override": false,
+  "cats": {
+   "senior": {
+    "split": false,
+    "n": 3,
+    "bros": 0,
+    "sis": 0
+   },
+   "college": {
+    "split": true,
+    "n": 20,
+    "bros": 11,
+    "sis": 9
+   },
+   "youth": {
+    "split": true,
+    "n": 0,
+    "bros": 1,
+    "sis": 2
+   },
+   "ya": {
+    "split": true,
+    "n": 0,
+    "bros": 3,
+    "sis": 1
+   },
+   "ism": {
+    "split": true,
+    "n": 0,
+    "bros": 6,
+    "sis": 3
+   }
+  },
+  "rooms": [
+   {
+    "name": "Basement",
+    "boards": 10,
+    "map": {
+     "v": 2,
+     "w": 7,
+     "h": 12,
+     "floor": [
+      "0011100",
+      "0011100",
+      "0011100",
+      "1111111",
+      "1111111",
+      "1111111",
+      "1111111",
+      "1111111",
+      "1111111",
+      "1111111",
+      "1111111",
+      "1111111"
+     ],
+     "pos": [
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       1,
+       8
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       4,
+       10
+      ]
+     ],
+     "items": [
+      {
+       "t": "mic",
+       "x": 3,
+       "y": 2.75,
+       "text": "Microphone"
+      },
+      {
+       "t": "exit",
+       "x": 0.5,
+       "y": 3,
+       "text": "Exit to restroom"
+      },
+      {
+       "t": "exit",
+       "x": 6,
+       "y": 3,
+       "text": "Exit"
+      },
+      {
+       "t": "exit",
+       "x": 3,
+       "y": 11.5,
+       "text": "Exit to front entrance"
+      }
+     ]
+    }
+   },
+   {
+    "name": "Joyland Room",
+    "boards": 3,
+    "map": {
+     "v": 2,
+     "w": 3,
+     "h": 7,
+     "floor": [
+      "111",
+      "111",
+      "111",
+      "111",
+      "111",
+      "111",
+      "111"
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "items": [
+      {
+       "t": "stairs",
+       "x": 0.5,
+       "y": -0.6,
+       "text": "Stairs"
+      }
+     ]
+    }
+   }
+  ],
+  "rr": {
+   "cfg": {
+    "ov": false,
+    "N": 39,
+    "R": 3,
+    "G": 3,
+    "seed": 312053706,
+    "teams": [
+     {
+      "k": "senior",
+      "label": "Senior 1"
+     },
+     {
+      "k": "senior",
+      "label": "Senior 2"
+     },
+     {
+      "k": "senior",
+      "label": "Senior 3"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 1"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 2"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 3"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 4"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 5"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 6"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 7"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 8"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 9"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 10"
+     },
+     {
+      "k": "cbros",
+      "label": "C Bros 11"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 1"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 2"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 3"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 4"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 5"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 6"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 7"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 8"
+     },
+     {
+      "k": "csis",
+      "label": "C Sis 9"
+     },
+     {
+      "k": "yboys",
+      "label": "Youth boys"
+     },
+     {
+      "k": "ygirls",
+      "label": "Youth girls 1"
+     },
+     {
+      "k": "ygirls",
+      "label": "Youth girls 2"
+     },
+     {
+      "k": "yabros",
+      "label": "YA Bros 1"
+     },
+     {
+      "k": "yabros",
+      "label": "YA Bros 2"
+     },
+     {
+      "k": "yabros",
+      "label": "YA Bros 3"
+     },
+     {
+      "k": "yasis",
+      "label": "YA Sis"
+     },
+     {
+      "k": "ismbros",
+      "label": "ISM Bros 1"
+     },
+     {
+      "k": "ismbros",
+      "label": "ISM Bros 2"
+     },
+     {
+      "k": "ismbros",
+      "label": "ISM Bros 3"
+     },
+     {
+      "k": "ismbros",
+      "label": "ISM Bros 4"
+     },
+     {
+      "k": "ismbros",
+      "label": "ISM Bros 5"
+     },
+     {
+      "k": "ismbros",
+      "label": "ISM Bros 6"
+     },
+     {
+      "k": "ismsis",
+      "label": "ISM Sis 1"
+     },
+     {
+      "k": "ismsis",
+      "label": "ISM Sis 2"
+     },
+     {
+      "k": "ismsis",
+      "label": "ISM Sis 3"
+     }
+    ],
+    "sig": "senior:Senior 1|senior:Senior 2|senior:Senior 3|cbros:C Bros 1|cbros:C Bros 2|cbros:C Bros 3|cbros:C Bros 4|cbros:C Bros 5|cbros:C Bros 6|cbros:C Bros 7|cbros:C Bros 8|cbros:C Bros 9|cbros:C Bros 10|cbros:C Bros 11|csis:C Sis 1|csis:C Sis 2|csis:C Sis 3|csis:C Sis 4|csis:C Sis 5|csis:C Sis 6|csis:C Sis 7|csis:C Sis 8|csis:C Sis 9|yboys:Youth boys|ygirls:Youth girls 1|ygirls:Youth girls 2|yabros:YA Bros 1|yabros:YA Bros 2|yabros:YA Bros 3|yasis:YA Sis|ismbros:ISM Bros 1|ismbros:ISM Bros 2|ismbros:ISM Bros 3|ismbros:ISM Bros 4|ismbros:ISM Bros 5|ismbros:ISM Bros 6|ismsis:ISM Sis 1|ismsis:ISM Sis 2|ismsis:ISM Sis 3"
+   },
+   "games": [
+    {
+     "id": "rr1",
+     "num": 1,
+     "round": 1,
+     "teams": [
+      6,
+      17,
+      25
+     ]
+    },
+    {
+     "id": "rr2",
+     "num": 2,
+     "round": 1,
+     "teams": [
+      9,
+      20,
+      31
+     ]
+    },
+    {
+     "id": "rr3",
+     "num": 3,
+     "round": 1,
+     "teams": [
+      16,
+      24,
+      38
+     ]
+    },
+    {
+     "id": "rr4",
+     "num": 4,
+     "round": 1,
+     "teams": [
+      14,
+      23,
+      37
+     ]
+    },
+    {
+     "id": "rr5",
+     "num": 5,
+     "round": 1,
+     "teams": [
+      2,
+      4,
+      36
+     ]
+    },
+    {
+     "id": "rr6",
+     "num": 6,
+     "round": 1,
+     "teams": [
+      12,
+      27,
+      33
+     ]
+    },
+    {
+     "id": "rr7",
+     "num": 7,
+     "round": 1,
+     "teams": [
+      10,
+      19,
+      34
+     ]
+    },
+    {
+     "id": "rr8",
+     "num": 8,
+     "round": 1,
+     "teams": [
+      1,
+      11,
+      29
+     ]
+    },
+    {
+     "id": "rr9",
+     "num": 9,
+     "round": 1,
+     "teams": [
+      7,
+      21,
+      26
+     ]
+    },
+    {
+     "id": "rr10",
+     "num": 10,
+     "round": 1,
+     "teams": [
+      3,
+      18,
+      30
+     ]
+    },
+    {
+     "id": "rr11",
+     "num": 11,
+     "round": 1,
+     "teams": [
+      8,
+      22,
+      32
+     ]
+    },
+    {
+     "id": "rr12",
+     "num": 12,
+     "round": 1,
+     "teams": [
+      13,
+      15,
+      28
+     ]
+    },
+    {
+     "id": "rr13",
+     "num": 13,
+     "round": 1,
+     "teams": [
+      0,
+      5,
+      35
+     ]
+    },
+    {
+     "id": "rr14",
+     "num": 14,
+     "round": 2,
+     "teams": [
+      1,
+      13,
+      27
+     ]
+    },
+    {
+     "id": "rr15",
+     "num": 15,
+     "round": 2,
+     "teams": [
+      9,
+      18,
+      36
+     ]
+    },
+    {
+     "id": "rr16",
+     "num": 16,
+     "round": 2,
+     "teams": [
+      12,
+      14,
+      34
+     ]
+    },
+    {
+     "id": "rr17",
+     "num": 17,
+     "round": 2,
+     "teams": [
+      11,
+      19,
+      28
+     ]
+    },
+    {
+     "id": "rr18",
+     "num": 18,
+     "round": 2,
+     "teams": [
+      6,
+      23,
+      35
+     ]
+    },
+    {
+     "id": "rr19",
+     "num": 19,
+     "round": 2,
+     "teams": [
+      0,
+      7,
+      38
+     ]
+    },
+    {
+     "id": "rr20",
+     "num": 20,
+     "round": 2,
+     "teams": [
+      8,
+      15,
+      30
+     ]
+    },
+    {
+     "id": "rr21",
+     "num": 21,
+     "round": 2,
+     "teams": [
+      22,
+      26,
+      33
+     ]
+    },
+    {
+     "id": "rr22",
+     "num": 22,
+     "round": 2,
+     "teams": [
+      2,
+      5,
+      16
+     ]
+    },
+    {
+     "id": "rr23",
+     "num": 23,
+     "round": 2,
+     "teams": [
+      3,
+      17,
+      31
+     ]
+    },
+    {
+     "id": "rr24",
+     "num": 24,
+     "round": 2,
+     "teams": [
+      4,
+      20,
+      37
+     ]
+    },
+    {
+     "id": "rr25",
+     "num": 25,
+     "round": 2,
+     "teams": [
+      10,
+      25,
+      32
+     ]
+    },
+    {
+     "id": "rr26",
+     "num": 26,
+     "round": 2,
+     "teams": [
+      21,
+      24,
+      29
+     ]
+    },
+    {
+     "id": "rr27",
+     "num": 27,
+     "round": 3,
+     "teams": [
+      4,
+      19,
+      33
+     ]
+    },
+    {
+     "id": "rr28",
+     "num": 28,
+     "round": 3,
+     "teams": [
+      1,
+      15,
+      36
+     ]
+    },
+    {
+     "id": "rr29",
+     "num": 29,
+     "round": 3,
+     "teams": [
+      9,
+      14,
+      26
+     ]
+    },
+    {
+     "id": "rr30",
+     "num": 30,
+     "round": 3,
+     "teams": [
+      12,
+      21,
+      25
+     ]
+    },
+    {
+     "id": "rr31",
+     "num": 31,
+     "round": 3,
+     "teams": [
+      5,
+      24,
+      32
+     ]
+    },
+    {
+     "id": "rr32",
+     "num": 32,
+     "round": 3,
+     "teams": [
+      3,
+      20,
+      27
+     ]
+    },
+    {
+     "id": "rr33",
+     "num": 33,
+     "round": 3,
+     "teams": [
+      10,
+      16,
+      35
+     ]
+    },
+    {
+     "id": "rr34",
+     "num": 34,
+     "round": 3,
+     "teams": [
+      6,
+      22,
+      30
+     ]
+    },
+    {
+     "id": "rr35",
+     "num": 35,
+     "round": 3,
+     "teams": [
+      8,
+      28,
+      34
+     ]
+    },
+    {
+     "id": "rr36",
+     "num": 36,
+     "round": 3,
+     "teams": [
+      2,
+      7,
+      18
+     ]
+    },
+    {
+     "id": "rr37",
+     "num": 37,
+     "round": 3,
+     "teams": [
+      13,
+      23,
+      31
+     ]
+    },
+    {
+     "id": "rr38",
+     "num": 38,
+     "round": 3,
+     "teams": [
+      0,
+      11,
+      37
+     ]
+    },
+    {
+     "id": "rr39",
+     "num": 39,
+     "round": 3,
+     "teams": [
+      17,
+      29,
+      38
+     ]
+    }
+   ],
+   "results": {
+    "rr10": [
+     18,
+     30,
+     3
+    ],
+    "rr4": [
+     14,
+     23,
+     37
+    ],
+    "rr13": [
+     35,
+     5,
+     0
+    ],
+    "rr12": [
+     13,
+     15,
+     28
+    ],
+    "rr11": [
+     22,
+     8,
+     32
+    ],
+    "rr2": [
+     31,
+     20,
+     9
+    ],
+    "rr9": [
+     26,
+     7,
+     21
+    ],
+    "rr1": [
+     25,
+     6,
+     17
+    ],
+    "rr8": [
+     11,
+     1,
+     29
+    ],
+    "rr3": [
+     24,
+     38,
+     16
+    ],
+    "rr7": [
+     34,
+     19,
+     10
+    ],
+    "rr6": [
+     27,
+     33,
+     12
+    ],
+    "rr5": [
+     4,
+     2,
+     36
+    ],
+    "rr23": [
+     31,
+     3,
+     17
+    ],
+    "rr18": [
+     23,
+     35,
+     6
+    ],
+    "rr15": [
+     36,
+     18,
+     9
+    ],
+    "rr19": [
+     0,
+     7,
+     38
+    ],
+    "rr17": [
+     11,
+     19,
+     28
+    ],
+    "rr24": [
+     20,
+     4,
+     37
+    ],
+    "rr16": [
+     34,
+     14,
+     12
+    ],
+    "rr21": [
+     26,
+     33,
+     22
+    ],
+    "rr22": [
+     2,
+     16,
+     5
+    ],
+    "rr25": [
+     32,
+     10,
+     25
+    ],
+    "rr14": [
+     27,
+     13,
+     1
+    ],
+    "rr20": [
+     8,
+     30,
+     15
+    ],
+    "rr26": [
+     21,
+     24,
+     29
+    ],
+    "rr27": [
+     33,
+     4,
+     19
+    ],
+    "rr29": [
+     14,
+     9,
+     26
+    ],
+    "rr33": [
+     35,
+     10,
+     16
+    ],
+    "rr30": [
+     21,
+     25,
+     12
+    ],
+    "rr31": [
+     32,
+     24,
+     5
+    ],
+    "rr35": [
+     34,
+     28,
+     8
+    ],
+    "rr37": [
+     31,
+     23,
+     13
+    ],
+    "rr39": [
+     29,
+     38,
+     17
+    ],
+    "rr32": [
+     20,
+     3,
+     27
+    ],
+    "rr38": [
+     37,
+     11,
+     0
+    ],
+    "rr34": [
+     30,
+     6,
+     22
+    ],
+    "rr28": [
+     15,
+     1,
+     36
+    ],
+    "rr36": [
+     18,
+     7,
+     2
+    ]
+   },
+   "stations": {},
+   "boards": {},
+   "orig": [
+    [
+     6,
+     17,
+     25
+    ],
+    [
+     9,
+     20,
+     31
+    ],
+    [
+     16,
+     24,
+     38
+    ],
+    [
+     14,
+     23,
+     37
+    ],
+    [
+     2,
+     4,
+     36
+    ],
+    [
+     12,
+     27,
+     33
+    ],
+    [
+     10,
+     19,
+     34
+    ],
+    [
+     1,
+     11,
+     29
+    ],
+    [
+     7,
+     21,
+     26
+    ],
+    [
+     3,
+     18,
+     30
+    ],
+    [
+     8,
+     22,
+     32
+    ],
+    [
+     13,
+     15,
+     28
+    ],
+    [
+     0,
+     5,
+     35
+    ],
+    [
+     1,
+     13,
+     27
+    ],
+    [
+     9,
+     18,
+     36
+    ],
+    [
+     12,
+     14,
+     34
+    ],
+    [
+     11,
+     19,
+     28
+    ],
+    [
+     6,
+     23,
+     35
+    ],
+    [
+     0,
+     7,
+     38
+    ],
+    [
+     8,
+     15,
+     30
+    ],
+    [
+     22,
+     26,
+     33
+    ],
+    [
+     2,
+     5,
+     16
+    ],
+    [
+     3,
+     17,
+     31
+    ],
+    [
+     4,
+     20,
+     37
+    ],
+    [
+     10,
+     25,
+     32
+    ],
+    [
+     21,
+     24,
+     29
+    ],
+    [
+     4,
+     19,
+     33
+    ],
+    [
+     1,
+     15,
+     36
+    ],
+    [
+     9,
+     14,
+     26
+    ],
+    [
+     12,
+     21,
+     25
+    ],
+    [
+     5,
+     24,
+     32
+    ],
+    [
+     3,
+     20,
+     27
+    ],
+    [
+     10,
+     16,
+     35
+    ],
+    [
+     6,
+     22,
+     30
+    ],
+    [
+     8,
+     28,
+     34
+    ],
+    [
+     2,
+     7,
+     18
+    ],
+    [
+     13,
+     23,
+     31
+    ],
+    [
+     0,
+     11,
+     37
+    ],
+    [
+     17,
+     29,
+     38
+    ]
+   ]
+  },
+  "tiebreak": {},
+  "elim": {
+   "fmt": {
+    "N": 39,
+    "B": 12,
+    "R": 15,
+    "E": 12,
+    "W": 4,
+    "resSize": 4,
+    "enSize": 3,
+    "resBonus": false,
+    "semBonus": true
+   },
+   "qualifiers": 27,
+   "dbl": false,
+   "resur": true,
+   "useGroups": true,
+   "size": 4,
+   "rounds": 3,
+   "byes": 12,
+   "X": 1,
+   "rejoin": 2,
+   "planSig": null,
+   "results": {
+    "M1-3": [
+     30,
+     24,
+     4
+    ],
+    "E1-3": [
+     1,
+     28,
+     38
+    ],
+    "E1-0": [
+     12,
+     6,
+     10
+    ],
+    "E1-2": [
+     16,
+     17,
+     19
+    ],
+    "E1-1": [
+     9,
+     5,
+     3
+    ],
+    "M1-2": [
+     29,
+     2,
+     0,
+     25
+    ],
+    "M1-0": [
+     7,
+     22,
+     13,
+     8
+    ],
+    "M1-1": [
+     15,
+     36,
+     37,
+     33
+    ]
+   },
+   "layout": {},
+   "stations": {},
+   "boards": {
+    "M2-0": 6,
+    "M2-1": 3,
+    "M2-2": 4,
+    "M2-3": 5,
+    "E2-0": 2
+   },
+   "pins": [],
+   "lbPins": [],
+   "adv": {},
+   "pinOff": {}
+  },
+  "enosh": {
+   "on": true,
+   "size": 3,
+   "rounds": 2,
+   "planSig": null
+  }
+ }
+}
